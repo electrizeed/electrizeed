@@ -6,7 +6,7 @@ I'm drawn to the intersections: understanding technology, telling stories, makin
 and everything that emerges when you mix disciplines.
 
 ### What I'm tinkering with
-- 🖨️ **From photo to 3D print**
+- 🖨️ **From 2D photo to 3D print**
 - 🤖 **Local AI instead of cloud**
 - 🌐 **Web & design**
 
